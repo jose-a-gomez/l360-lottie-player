@@ -1,0 +1,457 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		4A1B2C3D4E5F000000000050 /* LottieDebuggerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A1B2C3D4E5F000000000040 /* LottieDebuggerApp.swift */; };
+		4A1B2C3D4E5F000000000051 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A1B2C3D4E5F000000000041 /* ContentView.swift */; };
+		4A1B2C3D4E5F000000000052 /* AnimationPlayerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A1B2C3D4E5F000000000042 /* AnimationPlayerView.swift */; };
+		4A1B2C3D4E5F000000000053 /* FrameInspectorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A1B2C3D4E5F000000000043 /* FrameInspectorView.swift */; };
+		4A1B2C3D4E5F000000000054 /* LayerTreeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A1B2C3D4E5F000000000044 /* LayerTreeView.swift */; };
+		4A1B2C3D4E5F000000000055 /* JSONViewerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A1B2C3D4E5F000000000045 /* JSONViewerView.swift */; };
+		4A1B2C3D4E5F000000000056 /* ErrorConsoleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A1B2C3D4E5F000000000046 /* ErrorConsoleView.swift */; };
+		4A1B2C3D4E5F000000000057 /* LottieViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A1B2C3D4E5F000000000047 /* LottieViewModel.swift */; };
+		4A1B2C3D4E5F000000000058 /* LottieLayerInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A1B2C3D4E5F000000000048 /* LottieLayerInfo.swift */; };
+		4A1B2C3D4E5F000000000059 /* LottieViewRepresentable.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A1B2C3D4E5F000000000049 /* LottieViewRepresentable.swift */; };
+		4A1B2C3D4E5F00000000005A /* PerformanceMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A1B2C3D4E5F00000000004A /* PerformanceMonitor.swift */; };
+		4A1B2C3D4E5F00000000005B /* sample_animation.json in Resources */ = {isa = PBXBuildFile; fileRef = 4A1B2C3D4E5F00000000004B /* sample_animation.json */; };
+		4A1B2C3D4E5F00000000005C /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 4A1B2C3D4E5F00000000004C /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		4A1B2C3D4E5F000000000021 /* LottieDebugger.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LottieDebugger.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		4A1B2C3D4E5F000000000040 /* LottieDebuggerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LottieDebuggerApp.swift; sourceTree = "<group>"; };
+		4A1B2C3D4E5F000000000041 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		4A1B2C3D4E5F000000000042 /* AnimationPlayerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnimationPlayerView.swift; sourceTree = "<group>"; };
+		4A1B2C3D4E5F000000000043 /* FrameInspectorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FrameInspectorView.swift; sourceTree = "<group>"; };
+		4A1B2C3D4E5F000000000044 /* LayerTreeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LayerTreeView.swift; sourceTree = "<group>"; };
+		4A1B2C3D4E5F000000000045 /* JSONViewerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JSONViewerView.swift; sourceTree = "<group>"; };
+		4A1B2C3D4E5F000000000046 /* ErrorConsoleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ErrorConsoleView.swift; sourceTree = "<group>"; };
+		4A1B2C3D4E5F000000000047 /* LottieViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LottieViewModel.swift; sourceTree = "<group>"; };
+		4A1B2C3D4E5F000000000048 /* LottieLayerInfo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LottieLayerInfo.swift; sourceTree = "<group>"; };
+		4A1B2C3D4E5F000000000049 /* LottieViewRepresentable.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LottieViewRepresentable.swift; sourceTree = "<group>"; };
+		4A1B2C3D4E5F00000000004A /* PerformanceMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PerformanceMonitor.swift; sourceTree = "<group>"; };
+		4A1B2C3D4E5F00000000004B /* sample_animation.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = sample_animation.json; sourceTree = "<group>"; };
+		4A1B2C3D4E5F00000000004C /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		4A1B2C3D4E5F00000000004D /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		4A1B2C3D4E5F000000000031 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		4A1B2C3D4E5F000000000010 = {
+			isa = PBXGroup;
+			children = (
+				4A1B2C3D4E5F000000000011 /* LottieDebugger */,
+				4A1B2C3D4E5F000000000018 /* Products */,
+				4A1B2C3D4E5F000000000019 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		4A1B2C3D4E5F000000000011 /* LottieDebugger */ = {
+			isa = PBXGroup;
+			children = (
+				4A1B2C3D4E5F000000000012 /* App */,
+				4A1B2C3D4E5F000000000013 /* Views */,
+				4A1B2C3D4E5F000000000014 /* ViewModels */,
+				4A1B2C3D4E5F000000000015 /* Models */,
+				4A1B2C3D4E5F000000000016 /* Helpers */,
+				4A1B2C3D4E5F000000000017 /* Resources */,
+				4A1B2C3D4E5F00000000004C /* Assets.xcassets */,
+				4A1B2C3D4E5F00000000004D /* Info.plist */,
+			);
+			path = LottieDebugger;
+			sourceTree = "<group>";
+		};
+		4A1B2C3D4E5F000000000012 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				4A1B2C3D4E5F000000000040 /* LottieDebuggerApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		4A1B2C3D4E5F000000000013 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				4A1B2C3D4E5F000000000041 /* ContentView.swift */,
+				4A1B2C3D4E5F000000000042 /* AnimationPlayerView.swift */,
+				4A1B2C3D4E5F000000000043 /* FrameInspectorView.swift */,
+				4A1B2C3D4E5F000000000044 /* LayerTreeView.swift */,
+				4A1B2C3D4E5F000000000045 /* JSONViewerView.swift */,
+				4A1B2C3D4E5F000000000046 /* ErrorConsoleView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		4A1B2C3D4E5F000000000014 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				4A1B2C3D4E5F000000000047 /* LottieViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		4A1B2C3D4E5F000000000015 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				4A1B2C3D4E5F000000000048 /* LottieLayerInfo.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		4A1B2C3D4E5F000000000016 /* Helpers */ = {
+			isa = PBXGroup;
+			children = (
+				4A1B2C3D4E5F000000000049 /* LottieViewRepresentable.swift */,
+				4A1B2C3D4E5F00000000004A /* PerformanceMonitor.swift */,
+			);
+			path = Helpers;
+			sourceTree = "<group>";
+		};
+		4A1B2C3D4E5F000000000017 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				4A1B2C3D4E5F00000000004B /* sample_animation.json */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		4A1B2C3D4E5F000000000018 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				4A1B2C3D4E5F000000000021 /* LottieDebugger.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		4A1B2C3D4E5F000000000019 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		4A1B2C3D4E5F000000000020 /* LottieDebugger */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4A1B2C3D4E5F000000000003 /* Build configuration list for PBXNativeTarget "LottieDebugger" */;
+			buildPhases = (
+				4A1B2C3D4E5F000000000030 /* Sources */,
+				4A1B2C3D4E5F000000000031 /* Frameworks */,
+				4A1B2C3D4E5F000000000032 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LottieDebugger;
+			packageProductDependencies = (
+				4A1B2C3D4E5F000000000061 /* Lottie */,
+			);
+			productName = LottieDebugger;
+			productReference = 4A1B2C3D4E5F000000000021 /* LottieDebugger.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		4A1B2C3D4E5F000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					4A1B2C3D4E5F000000000020 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = 4A1B2C3D4E5F000000000002 /* Build configuration list for PBXProject "LottieDebugger" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 4A1B2C3D4E5F000000000010;
+			packageReferences = (
+				4A1B2C3D4E5F000000000060 /* XCRemoteSwiftPackageReference "lottie-ios" */,
+			);
+			productRefGroup = 4A1B2C3D4E5F000000000018 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				4A1B2C3D4E5F000000000020 /* LottieDebugger */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		4A1B2C3D4E5F000000000032 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4A1B2C3D4E5F00000000005B /* sample_animation.json in Resources */,
+				4A1B2C3D4E5F00000000005C /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		4A1B2C3D4E5F000000000030 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4A1B2C3D4E5F000000000050 /* LottieDebuggerApp.swift in Sources */,
+				4A1B2C3D4E5F000000000051 /* ContentView.swift in Sources */,
+				4A1B2C3D4E5F000000000052 /* AnimationPlayerView.swift in Sources */,
+				4A1B2C3D4E5F000000000053 /* FrameInspectorView.swift in Sources */,
+				4A1B2C3D4E5F000000000054 /* LayerTreeView.swift in Sources */,
+				4A1B2C3D4E5F000000000055 /* JSONViewerView.swift in Sources */,
+				4A1B2C3D4E5F000000000056 /* ErrorConsoleView.swift in Sources */,
+				4A1B2C3D4E5F000000000057 /* LottieViewModel.swift in Sources */,
+				4A1B2C3D4E5F000000000058 /* LottieLayerInfo.swift in Sources */,
+				4A1B2C3D4E5F000000000059 /* LottieViewRepresentable.swift in Sources */,
+				4A1B2C3D4E5F00000000005A /* PerformanceMonitor.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		4A1B2C3D4E5F000000000004 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		4A1B2C3D4E5F000000000005 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		4A1B2C3D4E5F000000000006 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = LottieDebugger/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.LottieDebugger;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		4A1B2C3D4E5F000000000007 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = LottieDebugger/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.LottieDebugger;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		4A1B2C3D4E5F000000000002 /* Build configuration list for PBXProject "LottieDebugger" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4A1B2C3D4E5F000000000004 /* Debug */,
+				4A1B2C3D4E5F000000000005 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4A1B2C3D4E5F000000000003 /* Build configuration list for PBXNativeTarget "LottieDebugger" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4A1B2C3D4E5F000000000006 /* Debug */,
+				4A1B2C3D4E5F000000000007 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		4A1B2C3D4E5F000000000060 /* XCRemoteSwiftPackageReference "lottie-ios" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/airbnb/lottie-ios.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 4.4.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		4A1B2C3D4E5F000000000061 /* Lottie */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 4A1B2C3D4E5F000000000060 /* XCRemoteSwiftPackageReference "lottie-ios" */;
+			productName = Lottie;
+		};
+/* End XCSwiftPackageProductDependency section */
+
+	};
+	rootObject = 4A1B2C3D4E5F000000000001 /* Project object */;
+}
